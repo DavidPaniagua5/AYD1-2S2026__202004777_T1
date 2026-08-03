@@ -1,9 +1,9 @@
 const express = require('express');
 const app = express();
-const PORT = 3000;
+const PORT = 5000;
 
 const NOMBRE = "David Paniagua";
-const CANCION = "David Kushner - Daylight";
+const ALBUM = "Daft Punk - Random Access Memories";
 
 app.get('/health', (req, res) => {
   res.send("Server OK");
@@ -12,7 +12,7 @@ app.get('/health', (req, res) => {
 app.get('/', (req, res) => {
   res.json({
     nombre: NOMBRE,
-    cancion_favorita: CANCION
+    album_favorito: ALBUM
   });
 });
 
